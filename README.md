@@ -1,43 +1,45 @@
-# Sales-Analytics-Dashboard-Excel
-An interactive Excel Sales Dashboard built using Pivot Tables, Slicers and Charts to analyze Revenue, Profit, Regions and Sales Channels.
+# Sales Analytics Dashboard - ABC Executive Summary & Profitability
 
-## 📊 Sales Dashboard
+An interactive Excel Sales Dashboard built using Pivot Tables, Slicers, and Charts to analyze Revenue, Profit, Regions, and Sales Channels.
 
-![Sales Dashboard](Sales_Dashboard.png)
+![Sales Dashboard Preview](Sales_Dashboard.png)
+
+## 🎯 Problem Statement
+Management lacked a centralized view of revenue performance, profit margins, regional demand, and sales channel effectiveness across international markets to make data-driven growth decisions.
 
 ## 🔑 Key Metrics
-- **Total Revenue:** $8,121,490
-- **Total Gross Profit:** $1,944,390
-- **Gross Profit Margin:** 23.94%
-- **Total Units Sold:** 2,749
-- **Total Orders:** 30
-- **Total COGS:** $6,177,100
-- **Total Data Rows:** 31 Rows (1 Header + 30 Orders)
+* **Total Revenue:** $8,121,490
+* **Total Gross Profit:** $1,944,390
+* **Gross Profit Margin:** 23.94%
+* **Total Units Sold:** 2,749
+* **Total Orders:** 30
+* **Total COGS:** $6,177,100
 
 ## 📈 Key Insights
-- Total Revenue generated is $8.12M, with a Gross Profit of $1.94M and a Gross Profit Margin of 23.94%.
-- India is the Top Country by Revenue with $2,431K, followed by USA ($988K) and Germany ($911K).
-- In Sales Channel, Online Sales contribute 74% and Offline Sales contribute 26%, which shows Online is the strongest channel.
-- Region-wise, Asia leads with 43%, followed by Europe at 30%, North America at 16% and Africa at 11%.
-- The dashboard covers 3 Product Categories: Electronics, Furniture and Office Supplies.
-- Revenue can be filtered by Country, Product, Year and Quarter using Slicers.
+* **Strong Profitability:** Generated **$8.12M** in revenue with **$1.94M** in gross profit, maintaining a healthy **23.94% profit margin**.
+* **Top Performing Markets:** **India ($2,431K)** leads in revenue, followed by **USA ($988K)** and **Germany ($911K)**.
+* **Channel Dominance:** **Online Sales contribute 74%** of total revenue while **Offline Sales account for 26%**, highlighting strong digital adoption.
+* **Regional Breakdown:** **Asia leads with 43%** of revenue, followed by **Europe (30%)**, **North America (16%)**, and **Africa (11%)**.
+* **Product Mix:** Tracks performance across 3 core categories: **Electronics, Furniture, and Office Supplies**.
+
+## 💡 Business Recommendations (Action Plan)
+* **Scale Online Channel Further (74% Share):** Since Online sales drive nearly three-quarters of revenue, invest in targeted digital marketing and online promotions to maximize ROI.
+* **Revive Offline Sales (26% Share):** Analyze offline bottlenecks using Country and Product slicers, and introduce in-store bundle offers to boost offline conversions.
+* **Strengthen Top Markets (India & Asia):** Ensure steady inventory and priority supply chain support in **India ($2,431K)** and the **Asia region (43%)** to prevent stock-outs.
+* **Expand Low-Performing Regions (Africa 11% & North America 16%):** Run localized pricing campaigns and product-specific discounts to capture market share in underperforming regions.
+* **Stabilize Monthly Revenue Dips:** Use the monthly trend analysis to offer seasonal promotions during low-performing months and maintain consistent cash flow.
 
 ## 🛠️ Tools Used
-- Microsoft Excel
-- Pivot Tables
-- Slicers
-- Pivot Charts
-- Bar Chart, Line Chart, Pie Chart, Donut Chart & Map Chart
+* Microsoft Excel
+* Pivot Tables & Pivot Charts
+* Slicers for Dynamic Filtering (Product, Country, Year & Quarter)
+* Line Chart, Bar Chart, Pie Chart, Donut Chart & Map Chart
 
-## 📂 File Included
-- **File Name:** `my dashboard.xlsx`
-- **Sheets in File:**
-    - `sales data` - Raw Sales Data (31 Rows)
-    - `All pivot tables` - Pivot Tables for Analysis
-    - `dashboard final` - Final Sales Dashboard
+## 📂 Files Included
+* `Sales_Analytics_Dashboard.xlsx` - Main Dashboard File (`sales data`, `All pivot tables`, `dashboard final`)
+* `Sales_Dashboard.png` - Dashboard Preview
 
 ## 🎯 What I Learned
-- How to summarize large data using Pivot Tables
-- How to filter data by Product, Country, Year and Quarter using Slicers
-- How to visualize Revenue and Profitability using Charts
-- How to build a clean and interactive Dashboard in Excel
+* Summarizing multi-dimensional sales data using Pivot Tables
+* Building dynamic dashboards with connected Slicers across Country, Product, Year, and Quarter
+* Translating raw financial metrics (Revenue, COGS, Gross Profit Margin) into actionable business recommendations.
